@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="80dp"
+    android:viewportWidth="112"
+    android:viewportHeight="80">
+    <group android:pivotX="47" android:pivotY="36" android:rotation="-13">
+        <path
+            android:fillColor="#C8899D"
+            android:pathData="M15,12H81Q87,12 87,18V54Q87,60 81,60H15Q9,60 9,54V18Q9,12 15,12Z" />
+        <path
+            android:pathData="M15,19H81"
+            android:strokeColor="#EFD0D8"
+            android:strokeLineCap="round"
+            android:strokeWidth="1.5" />
+    </group>
+    <group android:pivotX="66" android:pivotY="45" android:rotation="9">
+        <path
+            android:fillColor="#FFF8EE"
+            android:pathData="M31,22H100Q106,22 106,28V65Q106,71 100,71H31Q25,71 25,65V28Q25,22 31,22Z"
+            android:strokeColor="@color/accent"
+            android:strokeWidth="1" />
+        <path
+            android:fillColor="@color/accent_container"
+            android:pathData="M45,32A13,13 0,1 1,45 58A13,13 0,1 1,45 32Z" />
+        <path
+            android:fillColor="@color/accent"
+            android:pathData="M45,37A4,4 0,1 1,45 45A4,4 0,1 1,45 37ZM37,52C37,44 53,44 53,52C49,56 41,56 37,52Z" />
+        <path
+            android:pathData="M65,38H94M65,46H87"
+            android:strokeColor="@color/accent"
+            android:strokeLineCap="round"
+            android:strokeWidth="2" />
+        <path
+            android:pathData="M65,54H79"
+            android:strokeColor="#C8899D"
+            android:strokeLineCap="round"
+            android:strokeWidth="2" />
+    </group>
+</vector>

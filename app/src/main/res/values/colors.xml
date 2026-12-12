@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latihan 5: semua warna dipindah ke sini. Uji: ubah nilai primary,
+     semua warna yang memakainya ikut berubah. -->
+<resources>
+    <color name="primary">@color/accent</color>
+    <color name="surface">#FFFDFC</color>
+    <color name="background">#FBF6F6</color>
+    <color name="ink">#38282E</color>
+    <color name="text_muted">#6D555E</color>
+    <color name="accent">#955269</color>
+    <color name="accent_container">#F3E2E7</color>
+    <color name="outline">#E5D7DB</color>
+    <color name="error">#B42318</color>
+</resources>

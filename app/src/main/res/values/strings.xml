@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gabungan Pertemuan 5 + tambahan Pertemuan 6.
+     Tambahkan ke strings.xml proyek kalian (jangan menduplikasi
+     app_name atau nama lain yang sudah ada). -->
+<resources>
+    <string name="app_name">Profile Card</string>
+    <string name="judul_profil">Profil Saya</string>
+    <string name="subjudul_profil">Isi data untuk membuat kartu profil</string>
+    <string name="deskripsi_profil">Umur dihitung dari tahun lahir</string>
+    <string name="label_data_diri">Data diri</string>
+    <string name="hint_nama">Nama lengkap</string>
+    <string name="hint_email">Alamat email</string>
+    <string name="tombol_simpan">Simpan</string>
+    <string name="tombol_batal">Batal</string>
+    <string name="lihat_profil_tersimpan">Lihat profil tersimpan</string>
+    <string name="hapus_profil_tersimpan">Hapus profil tersimpan</string>
+    <string name="konfirmasi_hapus_profil">Hapus profil tersimpan?</string>
+    <string name="pesan_hapus_profil">Data profil akan dihapus dari aplikasi dan formulir akan dikosongkan.</string>
+    <string name="tombol_hapus">Hapus</string>
+    <string name="profil_dihapus">Profil tersimpan dihapus</string>
+    <string name="profil_disimpan">Profil disimpan: %1$s</string>
+    <string name="desc_foto">Foto profil</string>
+    <!-- TAMBAHAN Pertemuan 6 -->
+    <string name="judul_tentang">Kartu profil</string>
+    <string name="label_umur">Umur</string>
+    <string name="label_kategori_umur">Kategori</string>
+    <string name="umur_dalam_tahun">%1$d tahun</string>
+    <string name="data_profil_tidak_tersedia">Tidak tersedia</string>
+    <string name="tombol_kembali">Kembali</string>
+    <!-- TAMBAHAN Pertemuan 7 -->
+    <string name="hint_tahun_lahir">Tahun lahir</string>
+    <string name="contoh_tahun_lahir">2004</string>
+    <!-- TAMBAHAN Pertemuan 10 -->
+    <string name="lihat_pengguna">Lihat daftar pengguna</string>
+    <string name="memuat_data">Memuat data...</string>
+    <string name="pengguna_dimuat">%1$d pengguna dimuat</string>
+    <string name="pengguna_kosong">Belum ada pengguna</string>
+    <string name="pengguna_gagal">Daftar pengguna gagal dimuat</string>
+    <string name="gagal_terhubung">Tidak bisa terhubung. Cek koneksi internet, lalu coba lagi.</string>
+    <string name="coba_lagi">Coba lagi</string>
+    <string name="rekomendasi_lagu">Rekomendasi lagu</string>
+    <string name="rak_indie_indonesia">Indie Indonesia</string>
+    <string name="rak_hip_hop_rnb">Hip-hop &amp; R&amp;B</string>
+    <string name="lagu_memuat">Memuat lagu…</string>
+    <string name="lagu_kosong">Belum ada lagu di rak ini</string>
+    <string name="lagu_gagal">Daftar lagu gagal dimuat</string>
+    <string name="jumlah_lagu">%1$d lagu · Ketuk untuk cari di YouTube</string>
+    <string name="acak_lagu">Acak lagu</string>
+    <string name="tautan_lagu_tidak_tersedia">YouTube tidak bisa dibuka di perangkat ini</string>
+    <string name="judul_daftar_pengguna">Daftar Pengguna</string>
+    <string name="desc_inisial">Inisial nama</string>
+    <!-- BARU di Pertemuan 12 -->
+    <string name="fitur_perangkat">Fitur Perangkat</string>
+    <string name="judul_fitur">Fitur perangkat</string>
+    <string name="subjudul_fitur">Notifikasi, kamera bawaan, dan lokasi terakhir.</string>
+    <string name="tombol_notifikasi">Tampilkan Notifikasi</string>
+    <string name="tombol_kamera">Ambil Foto</string>
+    <string name="tombol_lokasi">Lihat Lokasi Terakhir</string>
+    <string name="desc_foto_kamera">Foto hasil kamera</string>
+    <string name="kembali">Kembali</string>
+    <string name="notifikasi_channel_name">Info Kartu Profil</string>
+    <string name="notifikasi_channel_desc">Notifikasi latihan Pertemuan 12</string>
+    <string name="notifikasi_title">Kartu Profil Pink</string>
+    <string name="notifikasi_text">Notifikasi latihan Pertemuan 12 berhasil tampil.</string>
+    <string name="judul_notifikasi_terkirim">Notifikasi dikirim</string>
+    <string name="notifikasi_terkirim">Geser layar dari atas untuk melihatnya.</string>
+    <string name="judul_notifikasi_belum_izin">Notifikasi belum diizinkan</string>
+    <string name="notifikasi_belum_izin">Buka pengaturan aplikasi untuk mengaktifkan notifikasi.</string>
+    <string name="judul_lokasi_belum_izin">Akses lokasi belum diizinkan</string>
+    <string name="lokasi_belum_izin">Buka pengaturan aplikasi untuk memberi izin lokasi.</string>
+    <string name="judul_gps_mati">Lokasi perangkat mati</string>
+    <string name="gps_mati">Nyalakan Lokasi di pengaturan cepat, lalu coba lagi.</string>
+    <string name="judul_lokasi_belum_tersedia">Lokasi belum tersedia</string>
+    <string name="lokasi_belum_tersedia">Buka aplikasi Peta sampai titik biru muncul, lalu kembali ke sini.</string>
+    <string name="judul_lokasi_terakhir">Lokasi terakhir</string>
+    <string name="lokasi_terakhir">Lintang %1$.6f\nBujur %2$.6f\n\nAkurasi %3$.1f m\nDiperbarui %4$s</string>
+    <string name="foto_berhasil">Hasil foto</string>
+    <string name="foto_dibatalkan">Pengambilan foto dibatalkan</string>
+    <string name="kamera_tidak_tersedia">Kamera tidak tersedia</string>
+</resources>
